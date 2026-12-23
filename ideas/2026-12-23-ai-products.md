@@ -1,6 +1,8 @@
 # AI products and staying useful
 
-Watched Eastern Master's reel on how quickly AI companies can absorb features that other startups build around their models. A model provider can release an update that does something a separate product was built to do. That puts pressure on businesses whose value depends on that capability.
+Working note · December 23, 2026 · Full audio review pending.
+
+Started reviewing Eastern Master's reel on how quickly AI companies can absorb features that other startups build around their models. A model provider can release an update that does something a separate product was built to do. That puts pressure on businesses whose value depends on that capability.
 
 Something to keep in mind when building our own apps. I want the value to come from how well everything works together and how much useful work each app gets done. A good workflow should become more capable as the underlying models improve.
 
