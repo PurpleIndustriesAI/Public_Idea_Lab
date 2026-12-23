@@ -1,0 +1,47 @@
+{
+  "nodes": [
+    {
+      "id": "root",
+      "type": "text",
+      "text": "Public Idea Lab",
+      "x": 0,
+      "y": 0,
+      "width": 240,
+      "height": 90
+    },
+    {
+      "id": "idea",
+      "type": "file",
+      "file": "ideas/2026-12-23-ai-products.md",
+      "x": 0,
+      "y": 180,
+      "width": 280,
+      "height": 90
+    },
+    {
+      "id": "wiki",
+      "type": "file",
+      "file": "wiki/Ideas.md",
+      "x": 320,
+      "y": 180,
+      "width": 240,
+      "height": 90
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "root",
+      "toNode": "idea",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e2",
+      "fromNode": "root",
+      "toNode": "wiki",
+      "fromSide": "right",
+      "toSide": "top"
+    }
+  ]
+}
